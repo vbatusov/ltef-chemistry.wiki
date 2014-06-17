@@ -18,7 +18,7 @@ ltef.py generates a pddl domain description based on the reaction file. Usage in
 
 ## Problems
 * Catalysts do not have atom mapping numbers. This leads to PDDL atom name collisions (due to AAM==0 for all atoms). It is best to avoid reactions with multi-atom catalysts.
-* List atoms without square brackets (example: e2_anti-zaitsev, the atom `TsO-, NH3, I-, H2O, ROH, Br-`, compare to previously mentioned `[H,C]`) are not handled. It is my strong opinion that there should be only one correct way of describing list atoms in RXN.
+* List atoms without square brackets (example: [e2_anti-zaitsev](https://github.com/vbatusov/ltef-chemistry/blob/master/reactions/corrected_chris/rxn_test/e2_anti-zaitsev.rxn), the atom `TsO-, NH3, I-, H2O, ROH, Br-`, compare to previously mentioned `[H,C]`) are not handled. It is my strong opinion that there should be only one correct way of describing list atoms in RXN.
 * No stereo, no charges, no isotopes.
 * Collisions between types and predicates. Example: hydrogen. Andrea never uses `hydrogen` as a PDDL predicate, only as a type. But this makes it impossible to have expressions like `(or (hydrogen ?a1) (alkyl ?a1))`.
 
