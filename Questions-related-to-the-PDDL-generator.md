@@ -22,6 +22,7 @@ ltef.py generates a pddl domain description based on the reaction file. Usage in
 * List atoms without square brackets (example: [e2_anti-zaitsev](https://github.com/vbatusov/ltef-chemistry/blob/master/reactions/corrected_chris/rxn_test/e2_anti-zaitsev.rxn), the atom `TsO-, NH3, I-, H2O, ROH, Br-`, compare to previously mentioned `[H,C]`) are not handled. It is my strong opinion that there should be only one correct way of describing list atoms in RXN.
 * No stereo, no charges, no isotopes.
 * Collisions between types and predicates. Example: hydrogen. Andrea never uses `hydrogen` as a PDDL predicate, only as a type. But this makes it impossible to have expressions like `(or (hydrogen ?a1) (alkyl ?a1))`.
+* Generic multi-atom R-groups are not handled, mainly because so far I have not seen any. But MarvinSketch allows to define complex R-groups, so this may be an issue in the future.
 
 ## Solutions?
 Please feel free to edit this page to suggest solutions.
