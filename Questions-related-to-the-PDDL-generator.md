@@ -10,11 +10,12 @@ ltef.py generates a pddl domain description based on the reaction file. Usage in
 * (precond.) under the existentials, all inequalities between atom names of same type, including action parameters
 * (precond.) disjunctions for many-valued R-groups
 * (precond.) disjunctions for RXN list atoms (e.g. `[H,C]`)
-* (precond.) predicates for atoms where necessary
+* (precond.) predicates for atoms where necessary (i.e., if atom type is not known for sure or not known at all)
 * (precond.) single-atom catalysts
 
 ## Helpful notes
 * PDDL atom names for R-groups begin with "r", e.g. `?r12`. PDDL atoms for non-R pseudoatoms are called by their type + AAM number, e.g. `?methyl5`. PDDL atom names for list atoms are formed by a concatenation of all involved atom names + AAM number, e.g. `[H,C]` yields `?hmethyl5`.
+* Nomenclature of predicates and types is incomplete in the program. Data needs to be gathered from all reactions.
 
 ## Problems
 * Catalysts do not have atom mapping numbers. This leads to PDDL atom name collisions (due to AAM==0 for all atoms). It is best to avoid reactions with multi-atom catalysts.
