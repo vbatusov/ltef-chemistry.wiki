@@ -1,24 +1,53 @@
 ltef.py generates a pddl domain description based on the reaction file. Usage information [here](https://github.com/vbatusov/ltef-chemistry/blob/master/python/README.md).
 
 ## Works well:
-* action name (discards non-alphanumeric characters)
+* action name (based on RXN file name, discards characters not in `[a-zA-Z0-9_]`)
+
+`e2_antizaitsev`
+
 * properly typed action parameters
+
+Types are either specific (e.g. `hydrogen`, `carbon`) or catch-all (`atom`). The latter usually requires a predicate to describe the atom.
+
+`:parameters (?c_26 - carbon ?o_6 - oxygen ?h_24 - hydrogen ?k_7 - potassium ?tsonh3ih2orohbr_8 - atom ?c_21 - carbon)`
+
 * positive and negative action effects
+
+`:effect (and (not (bond ?o_6 ?k_7)) (bond ?o_6 ?h_24) (bond ?k_7 ?tsonh3ih2orohbr_8) (not (bond ?c_21 ?tsonh3ih2orohbr_8)) (not (bond ?c_21 ?c_26)) (doubleBond ?c_21 ?c_26) (not (bond ?c_26 ?h_24)))`
+
 * (precond.) everything that involves reagent molecular structure
+
 * (precond.) all inequalities between distinct action parameters of the same type (I assume by looking at Andrea's files that pddl needs this)
+
+`:precondition (and (not (= ?c_21 ?c_26)) ...`
+
 * (precond.) typed existential quantification of non-parameters
+
+`... (exists (?h_4 - hydrogen ... ?c_13 - carbon ...) ...`
+
 * (precond.) under the existentials, all inequalities between atom names of same type, including action parameters
+
+`... (and (not (= ?h_11 ?h_16)) (not (= ?c_5 ?c_9)) (not (= ?h_11 ?h_2)) (not (= ?h_12 ?h_2)) ...`
+
 * (precond.) disjunctions for many-valued R-groups
+
+`... (or (alkyl ?r2_2) (hydrogen ?r2_2)) ...`
+
 * (precond.) disjunctions for RXN list atoms (e.g. `[H,C]`)
+
+`... (or (hydrogen ?hmethyl_5) (methyl ?hmethyl_5)) ...`
+
 * (precond.) predicates for atoms where necessary (i.e., if atom type is not known for sure or not known at all)
-* (precond.) single-atom catalysts
+
+* (precond.) ~~single-atom~~ arbitrary catalysts
 
 ## Helpful notes
-* PDDL atom names for R-groups begin with "r", e.g. `?r12`. PDDL atoms for non-R pseudoatoms are called by their type + AAM number, e.g. `?methyl5`. PDDL atom names for list atoms are formed by a concatenation of all involved atom names + AAM number, e.g. `[H,C]` yields `?hmethyl5`.
+* All atom names are made of a descriptive string followed by "_" and the atom's mapping number.
+* PDDL atom names for R-groups begin with "r", e.g. `?r1_2`. PDDL atoms for non-R pseudoatoms are named by their type, e.g. `?methyl_5`. PDDL atom names for list atoms are formed by a concatenation of all involved atom names, e.g. `[H,C]` yields `?hmethyl_5`.
 * Nomenclature of predicates and types is incomplete in the program. Data needs to be gathered from all reactions.
 
 ## Problems
-* Catalysts do not have atom mapping numbers. This leads to PDDL atom name collisions (due to AAM==0 for all atoms). It is best to avoid reactions with multi-atom catalysts.
+* ~~Catalysts do not have atom mapping numbers. This leads to PDDL atom name collisions (due to AAM==0 for all atoms). It is best to avoid reactions with multi-atom catalysts.~~ - [FIXED](https://github.com/vbatusov/ltef-chemistry/commit/4323e958f0015375342acb013629569fca36dc53)
 * List atoms without square brackets (example: [e2_anti-zaitsev](https://github.com/vbatusov/ltef-chemistry/blob/master/reactions/corrected_chris/rxn_test/e2_anti-zaitsev.rxn), the atom `TsO-, NH3, I-, H2O, ROH, Br-`, compare to previously mentioned `[H,C]`) are not handled. It is my strong opinion that there should be only one correct way of describing list atoms in RXN.
 * No stereo, no charges, no isotopes.
 * Collisions between types and predicates. Example: hydrogen. Andrea never uses `hydrogen` as a PDDL predicate, only as a type. But this makes it impossible to have expressions like `(or (hydrogen ?a1) (alkyl ?a1))`.
