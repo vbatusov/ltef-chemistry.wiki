@@ -52,7 +52,7 @@ I.e., if atom type is not known for sure or not known at all
 
 ## Problems
 * ~~Catalysts do not have atom mapping numbers. This leads to PDDL atom name collisions (due to AAM==0 for all atoms). It is best to avoid reactions with multi-atom catalysts.~~ - [FIXED](https://github.com/vbatusov/ltef-chemistry/commit/4323e958f0015375342acb013629569fca36dc53)
-* List atoms without square brackets (example: [e2_anti-zaitsev](https://github.com/vbatusov/ltef-chemistry/blob/master/reactions/corrected_chris/rxn_test/e2_anti-zaitsev.rxn), the atom `TsO-, NH3, I-, H2O, ROH, Br-`, compare to previously mentioned `[H,C]`) are not handled. It is my strong opinion that there should be only one correct way of describing list atoms in RXN.
+* List atoms without square brackets (example: [e2_anti-zaitsev](https://github.com/vbatusov/ltef-chemistry/blob/master/reactions/corrected_chris/rxn_test/e2_anti-zaitsev.rxn), the atom `TsO-, NH3, I-, H2O, ROH, Br-`, compare to previously mentioned `[H,C]` from [amide_synthesis_from_carboxylic_acid](https://github.com/vbatusov/ltef-chemistry/blob/master/reactions/corrected_chris/rxn_test/amide_synthesis_from_carboxylic_acid.rxn)) are not handled. It is my strong opinion that there should be only one correct way of describing list atoms in RXN.
 * No stereo, no charges, no isotopes.
 * Collisions between types and predicates. Example: hydrogen. Andrea never uses `hydrogen` as a PDDL predicate, only as a type. But this makes it impossible to have expressions like `(or (hydrogen ?a1) (alkyl ?a1))`.
 * Generic multi-atom R-groups are not handled, mainly because so far I have not seen any. But MarvinSketch allows to define complex R-groups, so this may be an issue in the future.
