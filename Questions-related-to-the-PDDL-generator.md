@@ -1,45 +1,49 @@
 ltef.py generates a pddl domain description based on the reaction file. Usage information [here](https://github.com/vbatusov/ltef-chemistry/blob/master/python/README.md).
 
 ## Works well:
-* action name (based on RXN file name, discards characters not in `[a-zA-Z0-9_]`)
+### Action names
+based on RXN file name, characters not in `[a-zA-Z0-9_]` are discarded
 
-`e2_antizaitsev`
+E.g. `e2_antizaitsev`, `alkyne_hydrogenation_with_lindlars_catalyst`
 
-* properly typed action parameters
-
-Types are either specific (e.g. `hydrogen`, `carbon`) or catch-all (`atom`). The latter usually requires a predicate to describe the atom.
+### Action parameters
+Parameters are typed. Types are either specific (e.g. `hydrogen`, `carbon`) or catch-all (`atom`). The latter usually requires a predicate to describe the atom.
 
 `:parameters (?c_26 - carbon ?o_6 - oxygen ?h_24 - hydrogen ?k_7 - potassium ?tsonh3ih2orohbr_8 - atom ?c_21 - carbon)`
 
-* positive and negative action effects
+### Action effects
+Positive and negative.
 
 `:effect (and (not (bond ?o_6 ?k_7)) (bond ?o_6 ?h_24) (bond ?k_7 ?tsonh3ih2orohbr_8) (not (bond ?c_21 ?tsonh3ih2orohbr_8)) (not (bond ?c_21 ?c_26)) (doubleBond ?c_21 ?c_26) (not (bond ?c_26 ?h_24)))`
 
-* (precond.) everything that involves reagent molecular structure
+### Preconditions:
+#### reagent molecular structure
 
-* (precond.) all inequalities between distinct action parameters of the same type (I assume by looking at Andrea's files that pddl needs this)
+#### inequalities between distinct action parameters of same type
+I assume by looking at Andrea's files that pddl needs this
 
 `:precondition (and (not (= ?c_21 ?c_26)) ...`
 
-* (precond.) typed existential quantification of non-parameters
+#### typed existential quantification of non-parameters
 
 `... (exists (?h_4 - hydrogen ... ?c_13 - carbon ...) ...`
 
-* (precond.) under the existentials, all inequalities between atom names of same type, including action parameters
+#### inequalities under the existentials
+All inequalities between atom names of same type, including action parameters, excluding inequalities already specified at the top level.
 
-`... (and (not (= ?h_11 ?h_16)) (not (= ?c_5 ?c_9)) (not (= ?h_11 ?h_2)) (not (= ?h_12 ?h_2)) ...`
+`...(exists ...) (and (not (= ?h_11 ?h_16)) (not (= ?c_5 ?c_9)) (not (= ?h_11 ?h_2)) (not (= ?h_12 ?h_2)) ...`
 
-* (precond.) disjunctions for many-valued R-groups
+#### disjunctions for many-valued R-groups
 
 `... (or (alkyl ?r2_2) (hydrogen ?r2_2)) ...`
 
-* (precond.) disjunctions for RXN list atoms (e.g. `[H,C]`)
+#### disjunctions for RXN list atoms
+`[H,C]` ->  `... (or (hydrogen ?hmethyl_5) (methyl ?hmethyl_5)) ...`
 
-`... (or (hydrogen ?hmethyl_5) (methyl ?hmethyl_5)) ...`
+#### predicates for atoms where necessary
+I.e., if atom type is not known for sure or not known at all
 
-* (precond.) predicates for atoms where necessary (i.e., if atom type is not known for sure or not known at all)
-
-* (precond.) ~~single-atom~~ arbitrary catalysts
+#### arbitrary catalysts
 
 ## Helpful notes
 * All atom names are made of a descriptive string followed by "_" and the atom's mapping number.
