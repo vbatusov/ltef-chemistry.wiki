@@ -58,7 +58,7 @@ I.e., if atom type is not known for sure or not known at all
 * Generic multi-atom R-groups are not handled, mainly because so far I have not seen any. But MarvinSketch allows to define complex R-groups, so this may be an issue in the future.
 
 ## Solutions?
-Please feel free to edit this page to suggest solutions.
+Please feel free to edit this page to suggest solutions, or, better yet, [open an issue](https://github.com/vbatusov/ltef-chemistry/issues?state=open).
 
 ## Future work
 * All of the above deals with PDDL domain descriptions. We also need to generate problem instances.
