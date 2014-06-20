@@ -23,4 +23,12 @@ sudo python setup.py develop
 
 ## Developing the web app [>>](http://docs.pylonsproject.org/projects/pyramid/en/latest/quick_tutorial/index.html#quick-tutorial)
 
-1. Hi.
+1. Create directories and set up virtual environment
+
+ ```
+cd
+mkdir ltef
+export VENV=~/ltef/env
+virtualenv $VENV
+ ```
+Can't proceed due to firewall on the server; will have to wait till Monday
