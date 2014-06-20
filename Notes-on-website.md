@@ -1,4 +1,4 @@
-## Setting up the remote server
+## Setting up the remote server (Fedora 20)
 1. Install setuptools
 
  ``sudo yum install python-setuptools`` - for installing Pyramid
@@ -9,12 +9,18 @@
 
  ``sudo yum install gcc`` - for one of the packages Pyramid builds
 
-3. Download & install Pyramid
+3. Download & install Pyramid [>>](http://docs.pylonsproject.org/projects/pyramid/en/latest/narr/install.html#installing-chapter)
 
- ``git clone https://github.com/Pylons/pyramid.git``
+ ```
+git clone https://github.com/Pylons/pyramid.git
+cd pyramid
+sudo python setup.py develop
+ ```
 
- ``cd pyramid``
+4. Install virtualenv (optional)
 
- ``sudo python setup.py develop``
+ ``sudo easy_install virtualenv``
 
+## Developing the web app [>>](http://docs.pylonsproject.org/projects/pyramid/en/latest/quick_tutorial/index.html#quick-tutorial)
 
+1. Hi.
