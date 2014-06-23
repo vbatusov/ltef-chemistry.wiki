@@ -1,3 +1,7 @@
+## TODO
+* Properly package core python code for distibution using setuptools; in the meantime, use symbolic links to local git repo
+
+
 ## Setting up the remote server (Fedora 20)
 1. Install setuptools
 
