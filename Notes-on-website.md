@@ -25,6 +25,22 @@ sudo python setup.py develop
 
  ``sudo easy_install virtualenv``
 
+## Building Indigo
+
+```
+sudo yum install cmake
+sudo yum install freetype-devel
+sudo yum install fontconfig-devel
+sudo yum install gcc
+sudo yum install gcc-c++
+git clone https://github.com/ggasoftware/indigo.git
+cd indigo
+python build_scripts/indigo-release-libs.py --preset=linux64
+python build_scripts/indigo-release-utils.py --preset=linux64
+python api/make-python-wrappers.py 	// result is in dist/indigo-python-1.1.12.zip
+```
+Then unzip indigo-python-1.1.12.zip anywhere as long as Python can find it.
+
 ## Developing the web app [>>](http://docs.pylonsproject.org/projects/pyramid/en/latest/quick_tutorial/index.html#quick-tutorial)
 
 1. Create directories and set up virtual environment
@@ -35,4 +51,3 @@ mkdir ltef
 export VENV=~/ltef/env
 virtualenv $VENV
  ```
-Can't proceed due to firewall on the server; will have to wait till Monday
