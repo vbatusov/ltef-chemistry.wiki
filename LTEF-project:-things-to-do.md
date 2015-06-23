@@ -82,3 +82,7 @@ Miscellaneous
 * Some reactions are not instantiated correctly because we don't know chemistry. Go over all reactions, find instantiation problems, and work with the chemistry department to sort them out.
 * Find out how to force Indigo not to rotate molecules arbitrarily.
 * Multiple products---a challenging and interesting task which will possibly require a different representation of chemical objects. In a nutshell: an arbitrary set of reactants and agents will likely support **several distinct chemical reactions**, and yield products for each, in certain proportions. This is highly relevant to the chemical curriculum, but we have not foreseen this.
+
+Refactoring
+-----
+`views.py` needs major refactoring. Currently, each view is associated with a single function, some of which are extremely bloated and poorly documented.
