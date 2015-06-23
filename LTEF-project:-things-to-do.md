@@ -23,7 +23,7 @@ The current [page](http://lto.scs.ryerson.ca/tools/learning) lacks any structure
 
 * Replace the single-column list with a more space-efficient solution and group reactions into teacher-defined sets
 * May need to show reaction groups only partially, with expansion on request
-* [Live search](http://vdw.github.io/HideSeek/): leave out for now; could be useful in the future
+* ~~[Live search](http://vdw.github.io/HideSeek/): leave out for now; could be useful in the future~~
 
 ### Individual reaction pages
 
