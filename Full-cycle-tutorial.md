@@ -6,7 +6,7 @@ This step-by-step tutorial will show how to create a new tool for the LTEF proje
 Let's build a part of the registration mechanism. The functionality is as follows:
 
 1. A teacher creates a course; an access code for the course is generated.
-2. A student uses the access code to register for the course.
+2. ~~A student uses the access code to register for the course.~~ - too similar; only the database part is covered here
 
 #### Creating database tables
 
@@ -125,9 +125,6 @@ Finally, add a table to display the courses which the current user already owns:
 ```
 Here, the `tr` with the repeat condition will be replicated by the templating engine as many times as there are items in the server-supplied collection `courses`. The variable `course` iterates over `courses` and will store `Course`-class objects.
 
-##### Enrollment
-(Exercise)
-
 #### Creating views
 
 The views are responsible for the data and logic behind the templates.
@@ -188,9 +185,6 @@ The last part is to extract a list of courses previously created by the same use
     # Obtain existing courses
     courses = DBSession.query(Course).filter(Course.owner == currentuser.id).all()
 ```
-
-##### Enrollment
-(Exercise)
 
 Result
 ------
