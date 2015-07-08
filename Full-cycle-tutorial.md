@@ -191,3 +191,7 @@ The last part is to extract a list of courses previously created by the same use
 
 ##### Enrollment
 (Exercise)
+
+Result
+------
+![result](https://dl.dropboxusercontent.com/u/72468076/createcourse.png)
