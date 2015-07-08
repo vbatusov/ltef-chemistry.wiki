@@ -183,7 +183,7 @@ Determine the presence of the POST request by the existence of a non-null value 
             message = "Course named '" + new_course_name + "' already exists"
 ```
 
-The last part is to extract a list of courses previously created by the same user. This is a simple select query.
+The last part is to extract a list of courses previously created by the same user (to populate the table in the template). This is a simple select query.
 ```python
     # Obtain existing courses
     courses = DBSession.query(Course).filter(Course.owner == currentuser.id).all()
