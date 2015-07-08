@@ -181,9 +181,6 @@ Determine the presence of the POST request by the existence of a non-null value 
             message = "Course '" + new_course_name + "' has been added"
         else:
             message = "Course named '" + new_course_name + "' already exists"
-
-    # Obtain existing courses
-    courses = DBSession.query(Course).filter(Course.owner == currentuser.id).all()
 ```
 
 The last part is to extract a list of courses previously created by the same user. This is a simple select query.
