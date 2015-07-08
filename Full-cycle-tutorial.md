@@ -168,7 +168,7 @@ Here, we are querying the database for the `User` object of the currently logged
 Determine the presence of the POST request by the existence of a non-null value in the `btnCreate` request parameter (this is the name of our button from the template). Extract the text field content from the parameter dictionary, and generate an access code for the course. Finally, check for existence of a course with this name in the DB (since names are unique), add the new course to the DB, and generate a message for the user.
 ```python
     # Handle form submission
-    if "btnCreate" in request.POST:
+    if "btnCreate" in request.params:
         new_course_name = request.params["txtTitle"]
         new_course_code = str(uuid.uuid4())[0:11].upper()  # or whatever
 
