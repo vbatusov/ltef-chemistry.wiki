@@ -52,7 +52,8 @@ Upon the addition of the above snippet to `models.py`, you will still not be abl
 $ rm ltefServer.sqlite
 $ initialize_ltefServer_db development.ini
 ```
-Note: explicit removal of the database file may not be the best practice, but my setup refuses to initialize the new database otherwise.
+**Note**: explicit removal of the database file may not be the best practice, but my setup refuses to initialize the new database otherwise.
+**Note**: when your project is set up in a virtual environment, the `initialize_ltefServer_db` script must be called relative to that environment, e.g. `$VENV/bin/initialize_ltefServer_db development.ini`.
 
 #### Creating routes
 In `__init__.py`:
