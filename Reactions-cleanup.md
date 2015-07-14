@@ -1,4 +1,4 @@
-This page contains questions about reactions which are currently online. Please edit this page to leave a comment if you have the expertise. Please ~~cross out~~ questions that have been solved.
+This page contains questions about reactions which are currently online. Please [edit](https://github.com/vbatusov/ltef-chemistry/wiki/Reactions-cleanup/_edit) this page to leave a comment if you have the expertise. Please ~~cross out~~ questions that have been solved.
 
 #### Amide synthesis from carboxylic acid
 
