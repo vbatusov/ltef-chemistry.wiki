@@ -109,6 +109,7 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
  * `H2O`, again, is a stable compound, how does it connect?
  * `ROH`: what does `R` stand for? Does `ROH` stand for alcohol? (If so, it should probably say `Alcohol` instead of `ROH`). In any case, how does it connect to the main molecule?
 
+<!---
 #### Elimination of alkyl halides
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/elimination_of_alkyl_halides.png)
@@ -116,11 +117,13 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
 #### Grignard reagent formation
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/grignard_reagent_formation.png)
-
+-->
 #### Halogen addition to alkenes
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/halogen_addition_to_alkenes.png)
 
+ * Let's agree to denote a halogen pseudoatom with `Halogen` instead of `X`.
+ * Again, can `X-X` be something like `Cl-Br`, or must they be the same element?
 
 #### Halogenation of alkynes
 
