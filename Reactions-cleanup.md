@@ -119,8 +119,12 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/grignard_reagent_formation.png)
 -->
 #### Halogen addition to alkenes
+#### Hydrogen halide addition to alkenes (Markovnikov)
+#### Halohydrin formation from alkenes
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/halogen_addition_to_alkenes.png)
+![](https://dl.dropboxusercontent.com/u/72468076/reactions/hydrogen_halide_addition_to_alkenes_(markovnikov).png)
+![](https://dl.dropboxusercontent.com/u/72468076/reactions/halohydrin_formation_from_alkene.png)
 
  * Let's agree to denote a halogen pseudoatom with `Halogen` instead of `X`.
  * Again, can `X-X` be something like `Cl-Br`, or must they be the same element?
@@ -135,17 +139,13 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/halogenation_of_benzene.png)
 -->
 
-#### Halohydrin formation from alkenes
-
-![](https://dl.dropboxusercontent.com/u/72468076/reactions/halohydrin_formation_from_alkene.png)
-
+<!---
 #### Hydration of alkynes
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/hydration_of_alkynes.png)
+-->
 
-#### Hydrogen halide addition to alkenes (Markovnikov)
 
-![](https://dl.dropboxusercontent.com/u/72468076/reactions/hydrogen_halide_addition_to_alkenes_(markovnikov).png)
 
 #### Nitration of benzene
 
