@@ -6,40 +6,41 @@ Please ~~cross out~~ questions that have been solved.
 
 Stereo
 ----
-On July 22, I've added stereo features to reactions. According to RXN file content, the following reactions have stereo features:
- * catalytic_hydrogenation_of_alkyne.rxn
+On July 22, I've added stereo features to reactions. According to RXN file content, the four reactions listed below have stereo features. Please go over them on the development website and try to answer the questions below. Please keep an eye out for cis/trans configurations where applicable, since I expect trouble in that area.
 
-  When folding (hiding) hydrogens, the stereo features disappear for both generic and specific reactions. Is this OK? Does this reaction need stereo features at all?
+#### catalytic_hydrogenation_of_alkyne.rxn
 
-  Are the stereo features correct for the generic reaction?
+ * When folding (hiding) hydrogens, the stereo features disappear for both generic and specific reactions. Is this OK? Does this reaction need stereo features at all?
 
-  Are the stereo features correct for the reaction instances?
+ * Are the stereo features correct for the generic reaction?
 
-  What about cis/trans?
+ * Are the stereo features correct for the reaction instances?
 
- * halohydrin_formation_from_alkene.rxn
+ * What about cis/trans?
 
-  Are the stereo features correct for the generic reaction?
+#### halohydrin_formation_from_alkene.rxn
 
-  Are the stereo features correct for the reaction instances?
+ * Are the stereo features correct for the generic reaction?
 
-  What about cis/trans?
+ * Are the stereo features correct for the reaction instances?
 
- * sn2_substitution_of_alkyl_halides_not_standardized.rxn
+ * What about cis/trans?
 
-  Are the stereo features correct for the generic reaction?
+#### sn2_substitution_of_alkyl_halides_not_standardized.rxn
 
-  Are the stereo features correct for the reaction instances?
+ * Are the stereo features correct for the generic reaction?
 
-  What about cis/trans?
+ * Are the stereo features correct for the reaction instances?
 
- * sn2_with_leaving_group.rxn
+ * What about cis/trans?
 
-  Are the stereo features correct for the generic reaction?
+#### sn2_with_leaving_group.rxn
 
-  Are the stereo features correct for the reaction instances?
+ * Are the stereo features correct for the generic reaction?
 
-  What about cis/trans?
+ * Are the stereo features correct for the reaction instances?
+
+ * What about cis/trans?
 
 <!---
 ~~Lists of atoms / fragments~~
@@ -62,7 +63,8 @@ On July 22, I've added stereo features to reactions. According to RXN file conte
 Since we are not going to render generic reactions (right?), this doesn't matter.
 -->
 
-
+General reaction questions
+----
 #### Amide synthesis from carboxylic acid
 
 ![image](https://dl.dropboxusercontent.com/u/72468076/reactions/amide_synthesis_from_carboxylic_acid.png)
