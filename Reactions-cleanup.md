@@ -125,6 +125,7 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
  * Let's agree to denote a halogen pseudoatom with `Halogen` instead of `X`.
  * Again, can `X-X` be something like `Cl-Br`, or must they be the same element?
 
+<!--
 #### Halogenation of alkynes
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/halogenation_of_alkynes.png)
@@ -132,6 +133,7 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
 #### Halogenation of benzene
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/halogenation_of_benzene.png)
+-->
 
 #### Halohydrin formation from alkenes
 
