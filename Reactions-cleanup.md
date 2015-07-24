@@ -144,7 +144,7 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
 -->
 
 
-
+<!---
 #### Nitration of benzene
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/nitration_of_benzene.png)
@@ -160,12 +160,13 @@ Hydrogen bond shown (as compared to some other reaction where it isn't)
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/ozonolysis_of_alkenes.png)
 
 Again, an explicit electrostatic? bond
+-->
 
 #### Polymerization of alkenes
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/polymerization_of_alkenes.png)
 
-Weird stars
+ * What are these stars?
 
 ####  SN1 substitution of alkyl halides
 
