@@ -67,23 +67,23 @@ Since we are not going to render generic reactions (right?), this doesn't matter
 
 ![image](https://dl.dropboxusercontent.com/u/72468076/reactions/amide_synthesis_from_carboxylic_acid.png)
 
-What does `C` stand for in the list `[H,C]` - is it methyl or alkyl? In either case, it should say so, e.g.: `[H,Alkyl]`.
+ * What does `C` stand for in the list `[H,C]` - is it methyl or alkyl? In either case, it should say so, e.g.: `[H,Alkyl]`.
 
 #### Bromination of alkanes with heat
 
 ![image](https://dl.dropboxusercontent.com/u/72468076/reactions/bromination_of_alkanes_with_heat.png)
 
-How is this different form *Halogenation of alkanes*?
+ * How is this different form *Halogenation of alkanes*?
 
-Shouldn't there be `Heat` over the arrow?
+ * Shouldn't there be `Heat` over the arrow?
 
 #### Halogenation of alkanes
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/halogenation_of_alkanes.png)
 
-How is this different from *Bromination of alkanes with heat*?
+ * How is this different from *Bromination of alkanes with heat*?
 
-Shouldn't `Br` be replaced with something more generic, i.e. `[F,Cl,Br,I]`? In that case, must both atoms in the second reactant be the same, or is it possible to have something like `F-Cl`?
+ * Since it's _halogenation_ and not _bromination_, shouldn't `Br` be replaced with something more generic, i.e. `[F,Cl,Br,I]`? In that case, must both atoms in the second reactant be the same, or is it possible to have something like `F-Cl`?
 
 <!---
 #### Cleavage of ethers with HI or HBr
@@ -95,11 +95,12 @@ Shouldn't `Br` be replaced with something more generic, i.e. `[F,Cl,Br,I]`? In t
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/deprotonation_terminal_alkyne.png)
 
-What is up with the second reactant here? Is there some kind of an assumed electrostatic bond, or should that "molecule" be split into two?
+ * What is up with the second reactant here? Is there some kind of an assumed electrostatic bond, or should that "molecule" be split into two?
 
 #### E2 anti-Zaitsev, E2 Zaitsev
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/e2_anti-zaitsev.png)
+![](https://dl.dropboxusercontent.com/u/72468076/reactions/e2_zaitsev.png)
 
 Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main molecule, preferably with pictures. Sample points of confusion:
  * `TsO-` has a free electron, is it this electron that forms the bond? Or is the connection made via some sub-atom of `Ts`?
@@ -107,11 +108,6 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
  * `I-`, `Br-`: no idea here at all.
  * `H2O`, again, is a stable compound, how does it connect?
  * `ROH`: what does `R` stand for? Does `ROH` stand for alcohol? (If so, it should probably say `Alcohol` instead of `ROH`). In any case, how does it connect to the main molecule?
-
-
-#### 
-
-![](https://dl.dropboxusercontent.com/u/72468076/reactions/e2_zaitsev.png)
 
 #### Elimination of alkyl halides
 
