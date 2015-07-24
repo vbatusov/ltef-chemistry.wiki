@@ -172,18 +172,18 @@ Again, an explicit electrostatic? bond
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/sn1_substitution_of_alkyl_halides_not_standardized.png)
 
-Halogen denoted X
+ * Halogen denoted X, see above.
 
-Not standardized?
+ * File name includes `not_standardized`. Is this reaction not properly standardized?
 
 #### SN2 substitution of alkyl halides
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/sn2_substitution_of_alkyl_halides_not_standardized.png)
 
-Not standardized?
+* File name includes `not_standardized`. Is this reaction not properly standardized?
 
 #### SN2 with leaving group
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/sn2_with_leaving_group.png)
 
-List molecules; ROH wtf?; Detached CH4
+ * Detached `CH4` on the left. Is it meant to be a separate molecule, or did it fall off by accident?
