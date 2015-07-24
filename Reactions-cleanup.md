@@ -6,7 +6,7 @@ Please ~~cross out~~ questions that have been solved.
 
 Stereo
 ----
-On July 22, I've added stereo features to reactions. According to RXN file content, the four reactions listed below have stereo features. Please go over them on the development website and try to answer the questions below. Please keep an eye out for cis/trans configurations where applicable, since I expect trouble in that area.
+On July 22, I've added stereo features to reactions. According to RXN file content, the four reactions listed below have stereo features. Please go over them on the [development website](http://lto.scs.ryerson.ca/tools/learning) and try to answer the questions below. Please keep an eye out for cis/trans configurations where applicable, since I expect trouble in that area.
 
 #### catalytic_hydrogenation_of_alkyne.rxn
 
