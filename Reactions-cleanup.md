@@ -118,9 +118,7 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/grignard_reagent_formation.png)
 -->
-#### Halogen addition to alkenes
-#### Hydrogen halide addition to alkenes (Markovnikov)
-#### Halohydrin formation from alkenes
+#### Halogen addition to alkenes, Hydrogen halide addition to alkenes (Markovnikov), Halohydrin formation from alkenes
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/halogen_addition_to_alkenes.png)
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/hydrogen_halide_addition_to_alkenes_(markovnikov).png)
