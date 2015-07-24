@@ -101,6 +101,14 @@ What is up with the second reactant here? Is there some kind of an assumed elect
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/e2_anti-zaitsev.png)
 
+Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main molecule, preferably with pictures. Sample points of confusion:
+ * `TsO-` has a free electron, is it this electron that forms the bond? Or is the connection made via some sub-atom of `Ts`?
+ * `NH3`: hydrogens complete the outer shell of `N`, so how does a stable compound form a bond with the main molecule?
+ * `I-`, `Br-`: no idea here at all.
+ * `H2O`, again, is a stable compound, how does it connect?
+ * `ROH`: what does `R` stand for? Does `ROH` stand for alcohol? (If so, it should probably say `Alcohol` instead of `ROH`). In any case, how does it connect to the main molecule?
+
+
 #### 
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/e2_zaitsev.png)
