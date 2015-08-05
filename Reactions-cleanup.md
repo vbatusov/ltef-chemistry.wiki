@@ -24,23 +24,35 @@ Not needed here.
 
  * What about cis/trans?
 
-The cis/trans designation is only relevant for compounds that have a double bond. See for example Alkyne Hydrogenation using Lindlar's Catalyst: the product is an alkene (a compound with a double bond), and hydrogenation always produces the cis-alkene, i.e. the hydrogens are located on the same side of the double bond relative to one another.
+Cis/trans is not relevant here. The cis/trans designation is only relevant for compounds that have a double bond. See for example Alkyne Hydrogenation using Lindlar's Catalyst: the product is an alkene (a compound with a double bond), and hydrogenation always produces the cis-alkene, i.e. the hydrogens are located on the same side of the double bond relative to one another.
 
 #### halohydrin_formation_from_alkene.rxn
 
  * Are the stereo features correct for the generic reaction?
 
+Not exactly. This is the not the standard way that we depict halohydrins. I will send you a picture (from a typical second-year organic chemistry textbook) so you can see it clearly. I will send it to you tonight (Aug 5).
+
  * Are the stereo features correct for the reaction instances?
 
+Not exactly. Same comment as above.
+
  * What about cis/trans?
+
+Cis/trans is not relevant here.
 
 #### sn2_substitution_of_alkyl_halides_not_standardized.rxn
 
  * Are the stereo features correct for the generic reaction?
 
+No. In the product vs. reactant, the molecule is flipped in a mirror plane. The stereochemistry (with the wedged lines and the hashed lines) would be correct if the molecule were not flipped in the mirror plane. Because the product molecule is flipped relative to the reactant, this is actually the wrong stereochemistry. This reaction also has other issues: for example, fluorine (F) is not a good leaving group and it should be removed from the list of halides. Also methane (CH4) would never be a nucleophile. My student (Mohammad) made a new version of this reaction that will hopefully solve these problems.
+
  * Are the stereo features correct for the reaction instances?
 
+No. See comments above.
+
  * What about cis/trans?
+
+Cis/trans is not relevant here.
 
 #### sn2_with_leaving_group.rxn
 
