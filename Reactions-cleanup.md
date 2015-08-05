@@ -12,11 +12,19 @@ On July 22, I've added stereo features to reactions. According to RXN file conte
 
  * When folding (hiding) hydrogens, the stereo features disappear for both generic and specific reactions. Is this OK? Does this reaction need stereo features at all?
 
+Stereo features are not needed here.
+
  * Are the stereo features correct for the generic reaction?
+
+Not needed here.
 
  * Are the stereo features correct for the reaction instances?
 
+Not needed here.
+
  * What about cis/trans?
+
+The cis/trans designation is only relevant for compounds that have a double bond. See for example Alkyne Hydrogenation using Lindlar's Catalyst: the product is an alkene (a compound with a double bond), and hydrogenation always produces the cis-alkene, i.e. the hydrogens are located on the same side of the double bond relative to one another.
 
 #### halohydrin_formation_from_alkene.rxn
 
