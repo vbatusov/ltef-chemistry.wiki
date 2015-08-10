@@ -149,7 +149,7 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
  * `H2O`, again, is a stable compound, how does it connect?
  * `ROH`: what does `R` stand for? Does `ROH` stand for alcohol? (If so, it should probably say `Alcohol` instead of `ROH`). In any case, how does it connect to the main molecule?
 
-You're absolutely right: this reaction has major issues. The leaving groups are totally wrong. My student, Mohammad, may have found a way around this issue to be able to draw the leaving group appropriately. Please test his solution with the reaction called "sn1_using_silver_nitrate". If this works, then we've found a way around this issue and we can fix this one too. (I wrote the same comments below in the SN1/SN2 substitution reactions.)
+You're absolutely right: this reaction has major issues. The leaving groups are totally wrong and they would not connect to the carbon-containing part of the molecule! My student, Mohammad, may have found a way around this issue to be able to draw the leaving group appropriately. Please test his solution with the reaction called "sn1_using_silver_nitrate". If this works, then we've found a way around this issue and we can fix this one too. (I wrote the same comments below in the SN1/SN2 substitution reactions.)
 
 <!---
 #### Elimination of alkyl halides
