@@ -93,13 +93,19 @@ General reaction questions
 
  * What does `C` stand for in the list `[H,C]` - is it methyl or alkyl? In either case, it should say so, e.g.: `[H,Alkyl]`.
 
+This reaction is wrong. Please take it down, i.e. remove it altogether.
+
 #### Bromination of alkanes with heat
 
 ![image](https://dl.dropboxusercontent.com/u/72468076/reactions/bromination_of_alkanes_with_heat.png)
 
  * How is this different form *Halogenation of alkanes*?
 
+It is not different. There are a few duplicates on the website. Please remove this reaction altogether: the next reaction (Halogenation of alkanes) is more generic and that's the one we want to keep. (We are also making you a list of which ones we want you to remove altogether and which ones to keep.)
+
  * Shouldn't there be `Heat` over the arrow?
+
+This reaction could work with heat or with with light.
 
 #### Halogenation of alkanes
 
@@ -107,7 +113,13 @@ General reaction questions
 
  * How is this different from *Bromination of alkanes with heat*?
 
+It is not different. Please keep this one, and remove the one called *Bromination of alkanes with heat*.
+
  * Since it's _halogenation_ and not _bromination_, shouldn't `Br` be replaced with something more generic, i.e. `[F,Cl,Br,I]`? In that case, must both atoms in the second reactant be the same, or is it possible to have something like `F-Cl`?
+
+The reaction with fluorine (F2) is so fast that it is explosive, so it's not very useful synthetically. The reaction with I2 is very slow. The generic list should only include Cl, Br, and I.
+
+In theory it is possible to use an "interhalogen" compound, e.g. ICl or BrCl. But this is not very often used in the lab because it would result in many different byproducts. So we will just keep it with Cl2 or Br2 (or I2).
 
 <!---
 #### Cleavage of ethers with HI or HBr
