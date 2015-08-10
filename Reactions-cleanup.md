@@ -241,3 +241,5 @@ My student, Mohammad, may have found a way around this issue to be able to draw 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/sn2_with_leaving_group.png)
 
  * Detached `CH4` on the left. Is it meant to be a separate molecule, or did it fall off by accident?
+
+I think this reaction involves methane (CH4) as a nucleophile. This would never work: methane is a terrible nucleophile. My student Mohammad has fixed this reaction.
