@@ -165,7 +165,14 @@ Please let me know how each of `[TsO-,NH3,I-,H2O,ROH,Br-]` connects to the main 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/halohydrin_formation_from_alkene.png)
 
  * Let's agree to denote a halogen pseudoatom with `Halogen` instead of `X`.
+
+You can denote it with whatever you want. X is very commonly used for halogen in organic chemistry. The students would probably see X most often, but halogen is fine with me.
+
+I'm not sure what you mean by "pseudoatom"?
+
  * Again, can `X-X` be something like `Cl-Br`, or must they be the same element?
+
+In theory, yes it could be an interhalogen compound. In practice, the two halogens are the same element.
 
 <!--
 #### Halogenation of alkynes
@@ -207,6 +214,8 @@ Again, an explicit electrostatic? bond
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/polymerization_of_alkenes.png)
 
  * What are these stars?
+
+This is the default way in which Marvin Sketch denotes a polymer that has unspecified endgroups. I don't know how to change it. This reaction should be a polymerization reaction, in which a monomer reacts to form a polymer. A polymer is a long chain of repeating units (each unit is called a monomer). For example, if you've ever played with paperclips before, stringing them together from end to end, you are making a monomer (a paperclip) into a polymer (a "polypaperclip"). In a polymerization reaction, there are always end-groups, i.e. the atom/molecule at the very end of the chain. The end groups result from the method of polymerization, specifically from the "initiation" step (the step that first initiates the growth of a polymer chain). For example, a radical initiator like benzoyl peroxide (https://en.wikipedia.org/wiki/Benzoyl_peroxide) will leave a benzoate group on either end of the polymer chain. The end-groups are not very important to the structure of the polymer: if you had 10 000 (or more) paperclips strung together, with two end groups on either end, it wouldn't really affect the nature or properties of your polypaperclip chain. I hope this makes sense. Anyway, Marvin Sketch denotes the unspecified end groups with asterisks. There should also be brackets here and a subscript "n". See for example: https://en.wikipedia.org/wiki/Polyethylene. The brackets could be rounded brackets or square brackets.
 
 ####  SN1 substitution of alkyl halides
 
