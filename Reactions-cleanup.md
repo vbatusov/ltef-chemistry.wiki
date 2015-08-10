@@ -133,6 +133,10 @@ In theory it is possible to use an "interhalogen" compound, e.g. ICl or BrCl. Bu
 
  * What is up with the second reactant here? Is there some kind of an assumed electrostatic bond, or should that "molecule" be split into two?
 
+It is a salt, sodium amide. The sodium has a positive charge (Na+ cation) and the amide has a negative charge (NH2(-) anion).
+
+This reaction can be made more generic. Any alkyl group will do, rather than just methyl.
+
 #### E2 anti-Zaitsev, E2 Zaitsev
 
 ![](https://dl.dropboxusercontent.com/u/72468076/reactions/e2_anti-zaitsev.png)
